@@ -1,0 +1,21 @@
+name = "locket-gold-doh"
+main = "src/index.js"
+compatibility_date = "2024-09-23"
+
+# Tạo KV namespace:  wrangler kv namespace create LG_KV
+# rồi dán id vào đây
+[[kv_namespaces]]
+binding = "LG_KV"
+id = "REPLACE_WITH_YOUR_KV_ID"
+
+[vars]
+# IP public của VPS chạy proxy MITM
+PROXY_IP = "203.0.113.10"
+# Domain sẽ bị chặn và trỏ về proxy
+SINKHOLE_HOSTS = "api.revenuecat.com"
+DEFAULT_APP_VERSION = "9692"
+# Root CA dạng base64 DER — script make-cert.sh in ra, dán vào đây
+CA_BASE64 = ""
+
+# PROXY_SECRET không đặt ở đây, dùng lệnh:
+#   wrangler secret put PROXY_SECRET

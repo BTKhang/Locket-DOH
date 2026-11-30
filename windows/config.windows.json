@@ -1,0 +1,23 @@
+{
+  "api_base": "https://doh.yourdomain.com",
+  "proxy_secret": "CHANGE_ME_TO_A_LONG_RANDOM_STRING",
+
+  "accept_any_host": true,
+
+  "client_cache_ttl": 60,
+  "mapping_cache_ttl": 1800,
+  "log_rewrites": true,
+
+  "default": {
+    "date": "2022-03-01",
+    "version": "9692",
+    "expires": "9692-01-01T01:01:01Z"
+  },
+
+  "fallback_mapping": {
+    "locket_gold": {
+      "product_identifier": "com.locket.Locket.gold.monthly",
+      "entitlements": ["gold"]
+    }
+  }
+}
